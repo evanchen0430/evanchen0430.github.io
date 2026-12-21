@@ -1,0 +1,28 @@
+---
+layout: null
+permalink: /cv/
+title: CV
+nav: true
+nav_order: 5
+sitemap: false
+---
+{% comment %}
+The "CV" menu item opens the PDF in the browser's built-in viewer.
+To update the CV, replace assets/pdf/Evan_Chen_CV.pdf with a new PDF of the same name.
+{% endcomment %}
+{%- assign cv_pdf = '/assets/pdf/Evan_Chen_CV.pdf' | relative_url -%}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>CV | {{ site.first_name }} {{ site.last_name }}</title>
+    <meta http-equiv="refresh" content="0; url={{ cv_pdf }}">
+    <link rel="canonical" href="{{ site.url }}{{ cv_pdf }}">
+    <script>
+      window.location.replace("{{ cv_pdf }}");
+    </script>
+  </head>
+  <body>
+    <p><a href="{{ cv_pdf }}">Open {{ site.first_name }} {{ site.last_name }}'s CV (PDF)</a></p>
+  </body>
+</html>

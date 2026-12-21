@@ -14,7 +14,7 @@ GitHub Actions (`.github/workflows/deploy.yml`) to the `gh-pages` branch.
 | News items | `_news/*.md` |
 | Publications | `_bibliography/papers.bib` |
 | Projects | `_projects/*.md` (figures in `assets/img/projects/`) |
-| CV page | `_data/cv.yml` |
+| CV (PDF opened by the "CV" menu item) | `assets/pdf/Evan_Chen_CV.pdf` |
 | Social links | `_data/socials.yml` |
 | Repositories page | `_data/repositories.yml` |
 | Site-wide settings | `_config.yml` |
