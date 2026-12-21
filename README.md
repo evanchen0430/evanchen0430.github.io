@@ -26,7 +26,7 @@ GitHub Actions (`.github/workflows/deploy.yml`) to the `gh-pages` branch.
 ```
 
 Gems are installed in `~/.local/share/website-gems` (set in the git-ignored `.bundle/config`).
-The full name in bold on the home page comes from a local copy of the template's layout, `_layouts/about.liquid`.
+The full name is bold thanks to local copies of two template files: `_layouts/about.liquid` (home-page heading) and `_includes/header.liquid` (top-left name).
 
 ## Publish a change
 
