@@ -1,0 +1,8 @@
+repo_description_lines_max: 2
+
+github_repos:
+  - evanchen0430/ML-Lane-Weighted-Branch-Aggregation
+  - ghosh64/RaceGAN
+  - evanchen0430/lane-GAN
+  - evanchen0430/stress_detection
+  - evanchen0430/depth_estimation

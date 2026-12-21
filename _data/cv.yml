@@ -1,0 +1,130 @@
+cv:
+  name: Evan (Yi-Huan) Chen
+  label: PhD Student, Computer Engineering
+  email: chen3966@purdue.edu
+  location: West Lafayette, IN
+  image: ""
+  summary: My research focuses on computational neuroscience, especially self-supervised learning on invasive and non-invasive neural recordings for brain–computer interface applications such as speech decoding.
+
+  social_networks:
+    - network: GitHub
+      username: evanchen0430
+
+  sections:
+    Education:
+      - institution: Purdue University
+        location: West Lafayette, IN
+        url: https://engineering.purdue.edu/ECE
+        area: Computer Engineering
+        studyType: PhD
+        start_date: 2025
+        end_date: 2030
+        highlights:
+          - Advisor - Prof. Joseph Makin
+          - "Coursework - Artificial Intelligence, Inference and Learning in Generative Models, Random Variables and Signals, Deep Learning"
+
+      - institution: Purdue University
+        location: West Lafayette, IN
+        url: https://engineering.purdue.edu/ECE
+        area: Computer Engineering (Concentration in AI/ML)
+        studyType: BS
+        start_date: 2021-08
+        end_date: 2024-12
+        score: "GPA 4.0/4.0"
+
+    Experience:
+      - company: Makin Lab, Purdue University
+        position: Graduate Researcher with Prof. Joseph Makin
+        location: West Lafayette, IN
+        start_date: 2025-08
+        end_date: present
+        highlights:
+          - Self-supervised learning on stereo-EEG (sEEG) recordings (ongoing).
+          - Decoded Utah-array neural data from a participant with ALS using an end-to-end approach.
+          - Designed a transformer-based model that converts neural signals to Whisper-compatible spectrogram embeddings, with a CNN feature extractor for local temporal structure and a transformer for global features across time.
+          - Proposed a direct word-prediction pipeline that connects the transformer's embeddings to Whisper's decoder.
+          - Achieved 11.76% word error rate on 1,450 test sentences with a 125,000-word vocabulary.
+
+      - company: Academia Sinica
+        position: Researcher with Dr. Yu Tsao
+        location: Taipei, Taiwan
+        start_date: 2026-06
+        end_date: 2026
+        highlights:
+          - Built a pipeline that decodes audio's binary intelligibility through a latent fMRI representation, to study the relationship between intelligibility and brain features.
+          - Combined a pretrained audio-to-fMRI CNN, a Perceiver-style fMRI cross-attention bridge and an fMRI-to-intelligibility CNN into one end-to-end classifier.
+          - Compared accuracy across brain regions; the right precentral gyrus reached 80.5%.
+
+      - company: Academia Sinica
+        position: Brain–Computer Interface Intern with Dr. Yu-Te Wang
+        location: Taipei, Taiwan
+        start_date: 2024-06
+        end_date: 2024-12
+        highlights:
+          - Developed a CNN for real-time stress detection from 20-channel EEG that extracts three levels of features (97.92% accuracy).
+          - Classified 8 body movements from 3-channel EMG (shoulder, bicep, forearm) with a CNN (94.01% accuracy).
+          - Built an automatic Python pipeline that predicts a user's gesture from EMG and generates motion-specific music with a melody-generation LLM.
+          - Collected EEG data for stress detection (timed arithmetic) and imagery visual evoked potentials.
+
+      - company: Autonomous Motorsports Purdue
+        position: Machine Learning Team Leader
+        location: West Lafayette, IN
+        start_date: 2022-08
+        end_date: 2024-12
+        highlights:
+          - Designed the Weighted Branch Aggregation CNN (WeBACNN), which combines feature maps from different network depths to optimize prediction speed and accuracy.
+          - Reached 3,846 FPS on a GPU (128× faster than real-time video, 46× faster than YOLOv8) with 93% accuracy.
+          - Built a GAN with a feature-extractor block and a WeBACNN backbone that improves accuracy to 95.8% on custom racetrack data.
+          - Deployed WeBACNN on a self-driving race-car prototype that navigated a racetrack without manual control.
+
+      - company: Purdue University
+        position: Undergraduate Researcher with Prof. Nak-seung Patrick Hyun
+        location: West Lafayette, IN
+        start_date: 2023-01
+        end_date: 2023-05
+        highlights:
+          - Derived Lagrange's equations for a Kapitza pendulum with an arc-oscillating base, simulated it in Python, and verified it against the vertically-oscillating case.
+
+    Publications:
+      - title: A Racing Dataset and Baseline Model for Track Detection in Autonomous Racing
+        authors:
+          - Shreya Ghosh
+          - Yi-Huan Chen
+          - Ching-Hsiang Huang
+          - Abu Shafin Mohammad Mahdee Jameel
+          - Chien Chou Ho
+          - Aly El Gamal
+          - Samuel Labi
+        publisher: arXiv preprint arXiv:2502.14068 (under review)
+        releaseDate: 2025-02-19
+        url: https://arxiv.org/abs/2502.14068
+
+      - title: Weighted Branch Aggregation Based Deep Learning Model for Track Detection in Autonomous Racing
+        authors:
+          - Shreya Ghosh
+          - Yi-Huan Chen
+          - Ching-Hsiang Huang
+          - Abu Shafin Mohammad Mahdee Jameel
+          - Aly El Gamal
+          - Samuel Labi
+        publisher: The Second Tiny Papers Track at ICLR 2024
+        releaseDate: 2024
+        url: https://openreview.net/forum?id=K3ilD3QhX6
+
+    Presentations:
+      - bullet: "**Machine Learning for Depth Estimation for Autonomous Driving Vehicles**. Purdue Fall Undergraduate Research Expo, Dec 2024."
+      - bullet: "**BrainPrint: Innovative Head-Mounted EEG Technology for Secure Personal Identification**. National Biotechnology Research Park Pitch Day, Taiwan, Sep 2024."
+      - bullet: "**RehabVerse: Mixed Reality Solution for Telerehabilitation**. National Biotechnology Research Park Pitch Day, Taiwan, Sep 2024."
+      - bullet: "**Race Track Lane Detection using Machine Learning**. Purdue Spring Undergraduate Research Expo, Apr 2023."
+
+    Skills:
+      - name: Research
+        icon: fa-solid fa-brain
+        keywords: "Machine Learning, Brain–Computer Interfaces, Computer Vision, Neural Signal Processing (EEG, sEEG, fMRI, EMG)"
+      - name: Programming
+        icon: fa-solid fa-code
+        keywords: "Python, PyTorch, C, C++"
+
+    Languages:
+      - name: Mandarin
+        summary: "Proficient"

@@ -1,0 +1,5 @@
+# Link co-author names on the publications page. Keys are lowercase last names.
+# Example:
+# "gamal":
+#   - firstname: ["Aly", "A."]
+#     url: https://example.com
